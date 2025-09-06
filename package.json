@@ -1,0 +1,25 @@
+{
+  "name": "chess-game",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest --runInBand"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ignasiusberneo/chess-game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ignasiusberneo/chess-game/issues"
+  },
+  "homepage": "https://github.com/ignasiusberneo/chess-game#readme",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
